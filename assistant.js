@@ -459,3 +459,20 @@ setTimeout(() => {
         addMessage('Привет! 👋 Я AI-ассистент BlackFrame AI.\n\nПомогу вам:\n✅ Найти медицинские промпты по категориям\n✅ Выбрать подходящий AI-инструмент\n✅ Разобраться с навигацией\n✅ Создать первое AI-видео\n\nСпросите меня о любой медицинской системе или инструменте!', 'assistant');
     }
 }, 500);
+document.addEventListener("DOMContentLoaded", () => {
+    const steps = document.querySelectorAll(".guide-step");
+
+    steps.forEach(step => {
+        // создаём кнопку открытия
+        const header = document.createElement("div");
+        header.classList.add("step-header");
+        header.innerHTML = `<h3>${step.querySelector("h3").innerText}</h3>`;
+        const originalTitle = step.querySelector("h3");
+        originalTitle.style.display = "none";
+        step.prepend(header);
+
+        header.addEventListener("click", () => {
+            step.classList.toggle("active");
+        });
+    });
+});

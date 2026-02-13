@@ -477,3 +477,23 @@ body {
         font-size: 2rem;
     }
 }
+.guide-step .step-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, padding 0.5s ease;
+    padding: 0 1rem;
+}
+
+.guide-step.active .step-content {
+    max-height: 1000px; /* достаточно большое значение для контента */
+    padding: 1rem;
+}
+.step-header::after {
+    content: "▼";
+    float: right;
+    transition: transform 0.5s ease;
+}
+
+.guide-step.active .step-header::after {
+    transform: rotate(-180deg);
+}
