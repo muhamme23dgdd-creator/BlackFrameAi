@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompts - BlackFrame AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo"><a href="index.html">BlackFrame AI</a></div>
+            <nav class="nav">
+                <a href="prompts.html" class="nav-link active">Prompts</a>
+                <a href="tools.html" class="nav-link">Tools</a>
+                <a href="guide.html" class="nav-link">How To Use</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container prompts-page">
+        <div class="prompts-header">
+            <h1 class="page-title">Prompt Library</h1>
+            <div class="filters">
+                <input type="text" id="searchInput" class="search-input" placeholder="Search prompts...">
+                <select id="categoryFilter" class="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="Cinematic">Cinematic</option>
+                    <option value="Epoxy">Epoxy</option>
+                    <option value="Motivational">Motivational</option>
+                    <option value="Funny Objects">Funny Objects</option>
+                    <option value="Reconstruction">Reconstruction</option>
+                    <option value="Anime Style">Anime Style</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="promptsGrid" class="prompts-grid"></div>
+        
+        <button id="loadMoreBtn" class="load-more-btn">Load More</button>
+    </main>
+
+    <div class="background-gradient"></div>
+
+    <script src="app.js"></script>
+    <script src="assistant.js"></script>
+</body>
+</html>

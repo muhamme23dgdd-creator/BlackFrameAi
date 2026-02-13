@@ -1,0 +1,842 @@
+[
+  {
+    "id": 1,
+    "title": "Complete Cardiac Cycle Visualization",
+    "category": "Cardiovascular System",
+    "description": "Full beating heart showing all chambers and blood flow",
+    "prompt": "Ultra realistic 3D medical animation of a complete human heart beating cycle, transparent chest cavity view, all four chambers visible with synchronized contractions, detailed valve movements, atrial and ventricular systole and diastole phases, cinematic volumetric lighting, slow motion 60fps, rotating camera angle, ultra HD 4K, scientific medical visualization"
+  },
+  {
+    "id": 2,
+    "title": "Coronary Artery Blood Flow",
+    "category": "Cardiovascular System",
+    "description": "Blood circulation through heart's coronary arteries",
+    "prompt": "Hyper realistic 3D visualization of coronary arteries wrapping around beating heart, red oxygenated blood flowing through vessels, detailed arterial branching patterns, translucent heart muscle tissue, macro cinematography, smooth camera tracking along artery path, volumetric rendering, 4K ultra HD, medical education quality"
+  },
+  {
+    "id": 3,
+    "title": "Heart Valve Mechanics",
+    "category": "Cardiovascular System",
+    "description": "Detailed heart valve opening and closing sequence",
+    "prompt": "Ultra detailed 3D animation of heart valves in action, mitral tricuspid aortic and pulmonary valves, precise opening and closing mechanisms, blood flow direction visualization, internal heart chamber perspective, cinematic lighting with subsurface scattering, slow motion capture, crystal clear 4K resolution, professional medical visualization"
+  },
+  {
+    "id": 4,
+    "title": "Arterial Blood Pressure Wave",
+    "category": "Cardiovascular System",
+    "description": "Pressure wave traveling through arterial system",
+    "prompt": "Medical 3D animation of arterial pressure wave propagation, pulse traveling from aorta through peripheral arteries, vessel wall expansion and contraction, blood flow velocity changes, transparent arterial walls, pressure gradient color mapping, cinematic camera following wave, 4K ultra HD, hemodynamic visualization"
+  },
+  {
+    "id": 5,
+    "title": "Capillary Exchange Process",
+    "category": "Cardiovascular System",
+    "description": "Microscopic nutrient exchange in capillaries",
+    "prompt": "Ultra detailed 3D microscopic visualization of capillary bed, single red blood cells squeezing through tiny vessels, oxygen and nutrient diffusion through capillary walls, tissue fluid exchange, arteriole to venule transition, extreme macro cinematography, scientific lighting, 4K ultra HD, microcirculation educational quality"
+  },
+  {
+    "id": 6,
+    "title": "Venous Return System",
+    "category": "Cardiovascular System",
+    "description": "Blood flowing back to heart through veins",
+    "prompt": "Realistic 3D animation of venous system, dark blue deoxygenated blood flowing toward heart, venous valves preventing backflow, muscle pump mechanism assistance, superior and inferior vena cava convergence, transparent anatomical context, smooth camera tracking, clinical lighting, 4K resolution, circulatory system teaching standard"
+  },
+  {
+    "id": 7,
+    "title": "Atherosclerotic Plaque Formation",
+    "category": "Cardiovascular System",
+    "description": "Progressive arterial plaque buildup",
+    "prompt": "Medical 3D time-lapse animation of atherosclerosis development, cholesterol deposits accumulating in arterial wall, plaque formation stages, progressive lumen narrowing, inflammatory response visualization, cross-sectional artery view, clinical diagnostic lighting, temporal progression indicators, 4K resolution, cardiovascular pathology demonstration"
+  },
+  {
+    "id": 8,
+    "title": "Cardiac Electrical Conduction",
+    "category": "Cardiovascular System",
+    "description": "Heart's electrical impulse pathway",
+    "prompt": "Realistic 3D medical animation of cardiac electrical conduction system, SA node initiating impulse, electrical signal traveling through AV node bundle of His and Purkinje fibers, blue electric current visualization overlaid on anatomically accurate heart, transparent tissue rendering, cinematic camera orbit, ultra HD 4K, medical teaching standard"
+  },
+  {
+    "id": 9,
+    "title": "Pulmonary Circulation Loop",
+    "category": "Cardiovascular System",
+    "description": "Blood oxygenation circuit through lungs",
+    "prompt": "Complete 3D visualization of pulmonary circulation, deoxygenated blood leaving right ventricle through pulmonary artery, branching into lung capillaries, gas exchange at alveolar interface, oxygenated blood returning via pulmonary veins to left atrium, color transition from blue to red, cinematic camera journey, 4K ultra HD, respiratory-cardiovascular integration"
+  },
+  {
+    "id": 10,
+    "title": "Myocardial Infarction Progression",
+    "category": "Cardiovascular System",
+    "description": "Heart attack tissue damage visualization",
+    "prompt": "Medical 3D animation of myocardial infarction, coronary artery blockage, downstream tissue oxygen deprivation, progressive cell death spreading through heart muscle, necrotic tissue color change, inflammatory response, ischemic zone identification, clinical perspective, diagnostic lighting, 4K resolution, cardiac emergency education"
+  },
+  {
+    "id": 11,
+    "title": "Brain Neuron Network Activity",
+    "category": "Nervous System",
+    "description": "Neural network firing patterns in brain",
+    "prompt": "Ultra realistic 3D visualization of brain neurons firing in synchrony, dendrites and axons visible, electrical impulses traveling as light bursts, synaptic connections illuminating, neural network patterns forming, transparent skull view, cinematic depth of field, bioluminescent glow effect, 4K ultra HD, neuroscience visualization"
+  },
+  {
+    "id": 12,
+    "title": "Synaptic Transmission Process",
+    "category": "Nervous System",
+    "description": "Neurotransmitter release at synapse",
+    "prompt": "Extreme macro 3D animation of synaptic cleft, neurotransmitter vesicles approaching presynaptic membrane, vesicle fusion and neurotransmitter release, molecules crossing synaptic gap, binding to postsynaptic receptors, ion channel opening, molecular detail level, scientific lighting, slow motion 240fps, 4K resolution, cellular neurobiology"
+  },
+  {
+    "id": 13,
+    "title": "Action Potential Propagation",
+    "category": "Nervous System",
+    "description": "Electrical signal traveling along neuron",
+    "prompt": "Medical 3D visualization of action potential moving along axon, sodium and potassium channel opening sequence, depolarization wave traveling, myelin sheath saltatory conduction, nodes of Ranvier detail, electrical gradient color coding, microscopic perspective, cinematic camera tracking signal, 4K ultra HD, neurophysiology education"
+  },
+  {
+    "id": 14,
+    "title": "Brain Cortex Layer Structure",
+    "category": "Nervous System",
+    "description": "Six-layered cerebral cortex architecture",
+    "prompt": "Detailed 3D cross-section of cerebral cortex, six distinct cellular layers visible, pyramidal neurons and interneurons identified, layer-specific connectivity patterns, gray matter detail, white matter fiber tracts below, histological accuracy, side lighting emphasizing depth, vertical camera movement through layers, 4K resolution, neuroanatomy teaching"
+  },
+  {
+    "id": 15,
+    "title": "Spinal Cord Cross-Section",
+    "category": "Nervous System",
+    "description": "Spinal cord internal structure and pathways",
+    "prompt": "Ultra realistic 3D cross-sectional view of spinal cord, butterfly-shaped gray matter central, white matter columns surrounding, dorsal and ventral nerve roots visible, sensory and motor pathways color-coded, meningeal layers protecting, anatomical precision, medical illustration lighting, slow rotation, 4K ultra HD, neuroanatomy visualization"
+  },
+  {
+    "id": 16,
+    "title": "Cerebrospinal Fluid Flow",
+    "category": "Nervous System",
+    "description": "CSF circulation through brain ventricles",
+    "prompt": "Medical 3D animation of cerebrospinal fluid production in choroid plexus, flow through ventricular system, circulation around brain and spinal cord, absorption into venous sinuses, transparent brain tissue, blue-tinted fluid, smooth fluid dynamics, cinematic camera journey following CSF path, 4K resolution, neurological protection system"
+  },
+  {
+    "id": 17,
+    "title": "Dopamine Reward Pathway",
+    "category": "Nervous System",
+    "description": "Brain reward circuit activation",
+    "prompt": "Realistic 3D visualization of mesolimbic dopamine pathway, ventral tegmental area neurons firing, dopamine release in nucleus accumbens, reward signal propagation to prefrontal cortex, neurotransmitter molecules shown as glowing particles, brain structures labeled, transparent skull, cinematic lighting, 4K ultra HD, addiction neuroscience education"
+  },
+  {
+    "id": 18,
+    "title": "Motor Cortex to Muscle Signal",
+    "category": "Nervous System",
+    "description": "Complete motor command pathway",
+    "prompt": "Comprehensive 3D medical animation of motor signal from brain to muscle, motor cortex neuron activation, signal descending through corticospinal tract, spinal cord motor neuron stimulation, axon traveling to neuromuscular junction, muscle fiber contraction, full body transparent view, electrical signal visualization, 4K resolution, motor system integration"
+  },
+  {
+    "id": 19,
+    "title": "Blood-Brain Barrier Function",
+    "category": "Nervous System",
+    "description": "Protective barrier around brain capillaries",
+    "prompt": "Ultra detailed 3D microscopic view of blood-brain barrier, brain capillary endothelial cells with tight junctions, astrocyte end-feet wrapping vessel, selective molecule transport, barrier protection mechanism, nutrients passing while toxins blocked, molecular scale visualization, scientific lighting, 4K ultra HD, neuroprotection education"
+  },
+  {
+    "id": 20,
+    "title": "Hippocampal Memory Formation",
+    "category": "Nervous System",
+    "description": "Memory encoding in hippocampus",
+    "prompt": "Medical 3D animation of hippocampal neurons during memory formation, synaptic strengthening through long-term potentiation, dendritic spine growth, new synaptic connections forming, neural pathway reinforcement, seahorse-shaped hippocampus structure, glowing activity patterns, cinematic camera movement, 4K resolution, memory neuroscience visualization"
+  },
+  {
+    "id": 21,
+    "title": "Alveolar Gas Exchange",
+    "category": "Respiratory System",
+    "description": "Oxygen and carbon dioxide exchange in lungs",
+    "prompt": "Ultra realistic 3D microscopic visualization of pulmonary alveoli, thin alveolar-capillary membrane, oxygen molecules diffusing into red blood cells, carbon dioxide releasing from blood, capillary network surrounding air sacs, hemoglobin color change from blue to red, extreme macro detail, scientific lighting, 4K ultra HD, respiratory physiology education"
+  },
+  {
+    "id": 22,
+    "title": "Breathing Mechanics Demonstration",
+    "category": "Respiratory System",
+    "description": "Diaphragm and lung expansion during breathing",
+    "prompt": "Medical 3D animation of respiratory cycle, diaphragm contracting and descending during inhalation, lung volume expansion, rib cage elevation, air flowing through trachea into bronchi and alveoli, exhalation reverse process, transparent chest wall, pressure gradient visualization, side view perspective, 4K resolution, pulmonary mechanics teaching"
+  },
+  {
+    "id": 23,
+    "title": "Bronchial Tree Structure",
+    "category": "Respiratory System",
+    "description": "Airway branching from trachea to bronchioles",
+    "prompt": "Detailed 3D visualization of complete bronchial tree, trachea bifurcation into main bronchi, successive branching into lobar and segmental bronchi, terminal bronchioles ending in alveolar sacs, tree-like architecture, translucent lung tissue, camera journey traveling down airways, cinematic lighting, 4K ultra HD, respiratory anatomy"
+  },
+  {
+    "id": 24,
+    "title": "Oxygen Hemoglobin Binding",
+    "category": "Respiratory System",
+    "description": "Molecular oxygen binding to hemoglobin",
+    "prompt": "Extreme macro 3D molecular animation of oxygen binding to hemoglobin, red blood cell internal view, four oxygen molecules attaching to hemoglobin protein, conformational change in protein structure, cooperative binding mechanism, molecular detail, scientific visualization style, rotation showing all angles, 4K resolution, biochemistry education"
+  },
+  {
+    "id": 25,
+    "title": "Larynx Vocal Cord Vibration",
+    "category": "Respiratory System",
+    "description": "Vocal cords producing sound",
+    "prompt": "Medical 3D animation of vocal cords during speech, laryngeal muscles adjusting cord tension, air pressure from lungs causing vibration, vocal fold oscillation creating sound waves, variable pitch demonstration, transparent neck anatomy, slow motion capture, superior view perspective, 4K ultra HD, phonation physiology"
+  },
+  {
+    "id": 26,
+    "title": "Pulmonary Surfactant Action",
+    "category": "Respiratory System",
+    "description": "Surfactant reducing alveolar surface tension",
+    "prompt": "Microscopic 3D visualization of pulmonary surfactant molecules lining alveolar surface, surface tension reduction preventing collapse, molecular layer at air-liquid interface, alveolar stability during breathing cycle, phospholipid molecular structure, extreme close-up, scientific lighting, 4K resolution, neonatal respiratory education"
+  },
+  {
+    "id": 27,
+    "title": "Cough Reflex Mechanism",
+    "category": "Respiratory System",
+    "description": "Protective airway clearance reflex",
+    "prompt": "Dynamic 3D medical animation of cough reflex, irritant detection in airways, neural signal to brain, glottis closure with pressure buildup, explosive air release expelling mucus and particles, diaphragm and abdominal muscle contraction, transparent torso view, high-speed capture, 4K ultra HD, respiratory defense mechanism"
+  },
+  {
+    "id": 28,
+    "title": "Asthma Airway Constriction",
+    "category": "Respiratory System",
+    "description": "Bronchial narrowing during asthma attack",
+    "prompt": "Medical 3D comparison of normal and asthmatic bronchiole, smooth muscle constriction, airway lumen narrowing, mucus hypersecretion, inflammatory cell infiltration, epithelial thickening, split-screen before-after, clinical diagnostic perspective, 4K resolution, pulmonary pathology visualization"
+  },
+  {
+    "id": 29,
+    "title": "Lung Compliance Demonstration",
+    "category": "Respiratory System",
+    "description": "Lung tissue elasticity and recoil",
+    "prompt": "Realistic 3D visualization of lung parenchyma elasticity, elastic fibers stretching during inhalation, elastic recoil during exhalation, compliance measurement demonstration, tissue deformation under pressure, microscopic structural detail, mechanical property illustration, scientific lighting, 4K ultra HD, respiratory biomechanics"
+  },
+  {
+    "id": 30,
+    "title": "Oxygen Saturation Gradient",
+    "category": "Respiratory System",
+    "description": "Blood oxygenation from lungs to tissues",
+    "prompt": "Comprehensive 3D medical animation of oxygen saturation levels throughout circulatory system, bright red fully oxygenated blood in pulmonary veins and arteries, gradual desaturation as oxygen delivered to tissues, color gradient from red to blue, hemoglobin saturation percentage overlay, full body circulation view, 4K resolution, oxygen transport physiology"
+  },
+  {
+    "id": 31,
+    "title": "Gastric Acid Secretion",
+    "category": "Digestive System",
+    "description": "Stomach lining producing hydrochloric acid",
+    "prompt": "Ultra detailed 3D microscopic view of gastric parietal cells, proton pumps actively secreting hydrochloric acid into stomach lumen, gastric glands structure, mucus layer protection, pH gradient visualization, cellular machinery visible, extreme macro perspective, scientific lighting, 4K ultra HD, gastrointestinal physiology"
+  },
+  {
+    "id": 32,
+    "title": "Peristaltic Wave Movement",
+    "category": "Digestive System",
+    "description": "Intestinal muscular contractions moving food",
+    "prompt": "Medical 3D animation of peristalsis in small intestine, circular and longitudinal smooth muscle layers contracting in waves, food bolus propulsion through digestive tract, rhythmic muscular coordination, transparent intestinal wall, wave propagation visualization, cinematic camera tracking movement, 4K resolution, digestive motility education"
+  },
+  {
+    "id": 33,
+    "title": "Intestinal Villi Absorption",
+    "category": "Digestive System",
+    "description": "Nutrient absorption through intestinal lining",
+    "prompt": "Extreme macro 3D visualization of intestinal villi and microvilli, finger-like projections increasing surface area, nutrient molecules crossing epithelial cells, active and passive transport, capillaries and lacteals receiving nutrients, brush border detail, molecular scale, scientific lighting, 4K ultra HD, absorption physiology"
+  },
+  {
+    "id": 34,
+    "title": "Liver Bile Production",
+    "category": "Digestive System",
+    "description": "Hepatocytes producing and secreting bile",
+    "prompt": "Detailed 3D medical animation of hepatic lobule, hepatocytes synthesizing bile, bile canaliculi collecting bile, flow through bile ducts to gallbladder, liver sinusoid blood supply, portal triad structure, microscopic cellular detail, golden-green bile coloring, 4K resolution, hepatobiliary system visualization"
+  },
+  {
+    "id": 35,
+    "title": "Pancreatic Enzyme Release",
+    "category": "Digestive System",
+    "description": "Pancreas secreting digestive enzymes",
+    "prompt": "Medical 3D visualization of pancreatic acinar cells, enzyme-containing zymogen granules, secretion into pancreatic duct, flow to duodenum, enzyme activation in intestinal lumen, fat protein and carbohydrate digestion, exocrine function demonstration, cellular detail, scientific lighting, 4K ultra HD, pancreatic physiology"
+  },
+  {
+    "id": 36,
+    "title": "Esophageal Swallowing Process",
+    "category": "Digestive System",
+    "description": "Food bolus traveling down esophagus",
+    "prompt": "Realistic 3D animation of swallowing mechanism, tongue pushing food bolus posteriorly, epiglottis closing airway, upper esophageal sphincter opening, peristaltic wave propelling food through esophagus, lower esophageal sphincter relaxing, entry into stomach, transparent neck and chest view, 4K resolution, deglutition phases"
+  },
+  {
+    "id": 37,
+    "title": "Colon Water Absorption",
+    "category": "Digestive System",
+    "description": "Large intestine reabsorbing water",
+    "prompt": "Medical 3D microscopic view of colonic epithelium, water molecules crossing from intestinal lumen into colonocytes, aquaporin channels facilitating transport, progressive stool solidification, haustral folds visible, osmotic gradient demonstration, cellular detail, scientific lighting, 4K ultra HD, large intestine function"
+  },
+  {
+    "id": 38,
+    "title": "Stomach Churning Motion",
+    "category": "Digestive System",
+    "description": "Mechanical food breakdown in stomach",
+    "prompt": "Dynamic 3D animation of gastric motility, stomach muscular contractions mixing food with gastric juice, chyme formation, grinding motion against pylorus, three muscle layers coordinating, internal stomach view, food consistency changes, cinematic perspective, 4K resolution, mechanical digestion visualization"
+  },
+  {
+    "id": 39,
+    "title": "Gut Microbiome Activity",
+    "category": "Digestive System",
+    "description": "Beneficial bacteria in intestinal lining",
+    "prompt": "Microscopic 3D visualization of intestinal microbiota, diverse bacterial species colonizing mucus layer, fermentation of dietary fiber, short-chain fatty acid production, symbiotic relationship with host, colorful bacterial rendering, intestinal villi background, extreme macro detail, 4K ultra HD, gut health education"
+  },
+  {
+    "id": 40,
+    "title": "Appendix Immune Function",
+    "category": "Digestive System",
+    "description": "Lymphoid tissue in appendix",
+    "prompt": "Medical 3D animation of vermiform appendix, lymphoid follicles in appendiceal wall, immune cell production and storage, beneficial bacteria reservoir, attachment to cecum, internal structure detail, immunological role demonstration, clinical perspective, 4K resolution, gastrointestinal immunity"
+  },
+  {
+    "id": 41,
+    "title": "Skeletal Muscle Contraction",
+    "category": "Musculoskeletal System",
+    "description": "Muscle fibers contracting at molecular level",
+    "prompt": "Ultra detailed 3D animation of sarcomere contraction, actin and myosin filaments sliding, cross-bridge cycling, Z-lines moving closer, muscle shortening mechanism, ATP-powered motor proteins, extreme macro molecular view, slow motion capture, scientific lighting, 4K ultra HD, muscle physiology education"
+  },
+  {
+    "id": 42,
+    "title": "Bone Remodeling Process",
+    "category": "Musculoskeletal System",
+    "description": "Osteoclasts and osteoblasts reshaping bone",
+    "prompt": "Medical 3D microscopic visualization of bone tissue remodeling, osteoclasts resorbing old bone, osteoblasts depositing new bone matrix, mineralization process, trabecular bone structure, cellular activity coordination, calcium homeostasis, time-lapse compression, 4K resolution, bone metabolism demonstration"
+  },
+  {
+    "id": 43,
+    "title": "Synovial Joint Movement",
+    "category": "Musculoskeletal System",
+    "description": "Knee joint articulation and lubrication",
+    "prompt": "Realistic 3D animation of knee joint in motion, articular cartilage surfaces gliding, synovial fluid lubricating joint space, meniscus cushioning, ligaments stabilizing, transparent skin and muscles, flexion and extension cycle, biomechanical accuracy, cinematic camera angle, 4K ultra HD, joint anatomy education"
+  },
+  {
+    "id": 44,
+    "title": "Tendon Force Transmission",
+    "category": "Musculoskeletal System",
+    "description": "Muscle force transfer through tendon to bone",
+    "prompt": "Medical 3D visualization of muscle-tendon-bone unit, muscle contraction generating force, tendon collagen fibers under tension, force transmission to bone, Achilles tendon example, stress distribution patterns, structural detail, biomechanical force vectors, 4K resolution, musculoskeletal mechanics"
+  },
+  {
+    "id": 45,
+    "title": "Spinal Vertebrae Alignment",
+    "category": "Musculoskeletal System",
+    "description": "Vertebral column structure and curves",
+    "prompt": "Detailed 3D anatomical visualization of complete spine, cervical thoracic lumbar and sacral regions, natural curvatures, intervertebral discs cushioning, spinal canal protecting cord, facet joint articulations, lateral and anterior views, bone texture detail, medical lighting, 4K ultra HD, spinal anatomy teaching"
+  },
+  {
+    "id": 46,
+    "title": "Fracture Healing Stages",
+    "category": "Musculoskeletal System",
+    "description": "Bone repair from fracture to union",
+    "prompt": "Medical 3D time-lapse of bone fracture healing, hematoma formation, callus development, woven bone replacing cartilage, remodeling to lamellar bone, progressive stages over weeks, cross-sectional view, cellular activity visible, temporal indicators, 4K resolution, orthopedic healing process"
+  },
+  {
+    "id": 47,
+    "title": "Muscle Fiber Types",
+    "category": "Musculoskeletal System",
+    "description": "Comparison of slow-twitch and fast-twitch fibers",
+    "prompt": "Comparative 3D microscopic view of muscle fiber types, Type I slow oxidative red fibers, Type IIa fast oxidative-glycolytic, Type IIx fast glycolytic white fibers, mitochondrial density differences, capillary supply variations, side-by-side comparison, cellular detail, 4K ultra HD, muscle physiology education"
+  },
+  {
+    "id": 48,
+    "title": "Neuromuscular Junction Signal",
+    "category": "Musculoskeletal System",
+    "description": "Nerve impulse triggering muscle contraction",
+    "prompt": "Extreme macro 3D animation of neuromuscular junction, motor neuron terminal approaching muscle fiber, acetylcholine vesicle release, neurotransmitter crossing synaptic cleft, binding to receptors, action potential initiation in muscle, molecular detail level, scientific visualization, 4K resolution, neuromuscular transmission"
+  },
+  {
+    "id": 49,
+    "title": "Ligament Stabilization Function",
+    "category": "Musculoskeletal System",
+    "description": "Knee ligaments preventing excessive movement",
+    "prompt": "Medical 3D animation of knee ligament function, ACL and PCL preventing anterior-posterior displacement, MCL and LCL providing medial-lateral stability, ligament fiber tension during stress, joint stabilization demonstration, transparent view of structures, stress-test simulation, 4K ultra HD, sports medicine education"
+  },
+  {
+    "id": 50,
+    "title": "Cartilage Shock Absorption",
+    "category": "Musculoskeletal System",
+    "description": "Articular cartilage cushioning joint impact",
+    "prompt": "Realistic 3D visualization of articular cartilage under load, extracellular matrix deformation, water exudation during compression, elastic recoil upon unloading, chondrocytes within lacunae, shock absorption mechanism, molecular structure detail, biomechanical testing simulation, 4K resolution, cartilage biomechanics"
+  },
+  {
+    "id": 51,
+    "title": "Thyroid Hormone Release",
+    "category": "Endocrine System",
+    "description": "Thyroid gland producing T3 and T4 hormones",
+    "prompt": "Medical 3D visualization of thyroid follicles, follicular cells synthesizing thyroid hormones, colloid storage, hormone release into bloodstream, TSH stimulation mechanism, butterfly-shaped gland structure, capillary network, molecular hormone detail, 4K ultra HD, thyroid physiology education"
+  },
+  {
+    "id": 52,
+    "title": "Insulin Glucose Regulation",
+    "category": "Endocrine System",
+    "description": "Pancreatic beta cells secreting insulin",
+    "prompt": "Detailed 3D animation of pancreatic islet of Langerhans, beta cells detecting elevated blood glucose, insulin granule exocytosis, insulin entering circulation, glucose uptake by cells, blood sugar lowering effect, cellular and systemic levels, scientific visualization, 4K resolution, diabetes education"
+  },
+  {
+    "id": 53,
+    "title": "Adrenal Stress Response",
+    "category": "Endocrine System",
+    "description": "Adrenal glands releasing cortisol and adrenaline",
+    "prompt": "Medical 3D visualization of adrenal glands atop kidneys, cortex secreting cortisol, medulla releasing epinephrine and norepinephrine, stress hormone cascade, hypothalamic-pituitary-adrenal axis, systemic effects on body, gland internal structure, cinematic perspective, 4K ultra HD, stress physiology"
+  },
+  {
+    "id": 54,
+    "title": "Pituitary Master Gland Function",
+    "category": "Endocrine System",
+    "description": "Pituitary controlling other endocrine glands",
+    "prompt": "Comprehensive 3D animation of pituitary gland, anterior and posterior lobes, releasing hormones targeting thyroid adrenal and gonads, hypothalamic control, hormonal feedback loops, small gland with large influence, brain base location, hormone pathways visualization, 4K resolution, endocrine system integration"
+  },
+  {
+    "id": 55,
+    "title": "Growth Hormone Effects",
+    "category": "Endocrine System",
+    "description": "GH stimulating tissue growth",
+    "prompt": "Medical 3D visualization of growth hormone from pituitary, circulating to target tissues, stimulating protein synthesis, bone lengthening at epiphyseal plates, muscle growth, metabolic effects, before-after comparison, cellular and organ level effects, 4K ultra HD, growth physiology education"
+  },
+  {
+    "id": 56,
+    "title": "Parathyroid Calcium Control",
+    "category": "Endocrine System",
+    "description": "PTH regulating blood calcium levels",
+    "prompt": "Detailed 3D animation of parathyroid glands, chief cells detecting low calcium, PTH secretion, effects on bone kidneys and intestines, calcium mobilization, homeostatic balance restoration, four small glands behind thyroid, molecular signaling, 4K resolution, calcium metabolism"
+  },
+  {
+    "id": 57,
+    "title": "Ovarian Hormone Cycle",
+    "category": "Endocrine System",
+    "description": "Estrogen and progesterone fluctuations",
+    "prompt": "Medical 3D visualization of ovarian follicle development, estrogen secretion during follicular phase, ovulation, corpus luteum progesterone production, menstrual cycle coordination, hormonal feedback to pituitary, ovarian structure detail, temporal cycle representation, 4K ultra HD, reproductive endocrinology"
+  },
+  {
+    "id": 58,
+    "title": "Testosterone Production",
+    "category": "Endocrine System",
+    "description": "Leydig cells producing testosterone",
+    "prompt": "Microscopic 3D animation of testicular Leydig cells, testosterone biosynthesis, secretion into bloodstream, effects on muscle bone and reproductive tissues, negative feedback to hypothalamus, seminiferous tubule context, cellular detail, hormonal pathway, 4K resolution, male endocrine physiology"
+  },
+  {
+    "id": 59,
+    "title": "Melatonin Circadian Rhythm",
+    "category": "Endocrine System",
+    "description": "Pineal gland regulating sleep-wake cycle",
+    "prompt": "Medical 3D visualization of pineal gland, melatonin synthesis and release in response to darkness, circadian rhythm regulation, light suppression mechanism, hormone traveling to brain receptors, day-night cycle comparison, deep brain location, 4K ultra HD, chronobiology education"
+  },
+  {
+    "id": 60,
+    "title": "Glucagon Counter-Regulation",
+    "category": "Endocrine System",
+    "description": "Alpha cells raising blood glucose",
+    "prompt": "Detailed 3D animation of pancreatic alpha cells, glucagon secretion in response to low blood sugar, glycogen breakdown in liver, glucose release to bloodstream, opposite effect to insulin, islet cellular organization, hormonal balance, scientific visualization, 4K resolution, glucose homeostasis"
+  },
+  {
+    "id": 61,
+    "title": "Phagocytosis Bacterial Engulfment",
+    "category": "Immune System",
+    "description": "White blood cell consuming bacteria",
+    "prompt": "Ultra detailed 3D microscopic animation of neutrophil phagocytosis, pseudopods extending around bacterium, phagosome formation, lysosome fusion, bacterial digestion, immune cell crawling motion, extreme macro cellular detail, dynamic camera following action, 4K ultra HD, innate immunity visualization"
+  },
+  {
+    "id": 62,
+    "title": "Antibody-Antigen Binding",
+    "category": "Immune System",
+    "description": "Y-shaped antibodies neutralizing pathogens",
+    "prompt": "Molecular 3D animation of antibody binding to viral antigen, Y-shaped immunoglobulin structure, variable region specificity, neutralization and opsonization, complement activation, molecular detail level, scientific visualization style, rotation showing binding site, 4K resolution, adaptive immunity education"
+  },
+  {
+    "id": 63,
+    "title": "T Cell Activation Process",
+    "category": "Immune System",
+    "description": "T lymphocyte recognizing infected cell",
+    "prompt": "Medical 3D visualization of T cell activation, antigen presentation by MHC molecules, T cell receptor binding, co-stimulatory signals, clonal expansion, cytotoxic T cell attacking infected cell, lymph node setting, cellular immunology detail, 4K ultra HD, cell-mediated immunity"
+  },
+  {
+    "id": 64,
+    "title": "Inflammatory Response Cascade",
+    "category": "Immune System",
+    "description": "Local inflammation at injury site",
+    "prompt": "Comprehensive 3D animation of acute inflammation, tissue injury triggering mast cell degranulation, histamine release causing vasodilation, increased vascular permeability, neutrophil extravasation, complement cascade activation, redness swelling heat pain signs, 4K resolution, inflammatory pathophysiology"
+  },
+  {
+    "id": 65,
+    "title": "Natural Killer Cell Attack",
+    "category": "Immune System",
+    "description": "NK cells destroying tumor cells",
+    "prompt": "Dramatic 3D visualization of NK cell recognizing cancer cell, perforin and granzyme release, pore formation in target membrane, apoptosis induction, tumor cell death, innate immunity surveillance, cellular detail, cinematic perspective, 4K ultra HD, cancer immunology"
+  },
+  {
+    "id": 66,
+    "title": "Complement System Activation",
+    "category": "Immune System",
+    "description": "Cascade of proteins attacking pathogens",
+    "prompt": "Medical 3D molecular animation of complement cascade, C3 cleavage, membrane attack complex formation, bacterial cell wall perforation, lysis of pathogen, opsonization enhancement, plasma protein cascade, molecular detail, scientific lighting, 4K resolution, innate immune mechanisms"
+  },
+  {
+    "id": 67,
+    "title": "Lymphocyte Circulation Pattern",
+    "category": "Immune System",
+    "description": "T and B cells trafficking through lymphoid organs",
+    "prompt": "Systemic 3D visualization of lymphocyte circulation, cells traveling from thymus and bone marrow, through lymph nodes and spleen, recirculation via blood and lymphatic vessels, immune surveillance throughout body, transparent anatomical view, cell tracking, 4K ultra HD, immune system organization"
+  },
+  {
+    "id": 68,
+    "title": "Macrophage Antigen Presentation",
+    "category": "Immune System",
+    "description": "Macrophage activating T helper cells",
+    "prompt": "Detailed 3D cellular animation of macrophage processing pathogen, antigen presentation on MHC class II, T helper cell recognition, cytokine secretion, immune response amplification, cell-cell interaction detail, immunological synapse formation, 4K resolution, adaptive immunity initiation"
+  },
+  {
+    "id": 69,
+    "title": "Allergic Reaction Mechanism",
+    "category": "Immune System",
+    "description": "IgE-mediated mast cell degranulation",
+    "prompt": "Medical 3D visualization of allergic response, allergen binding to IgE on mast cell surface, cross-linking triggering degranulation, histamine and inflammatory mediator release, systemic effects, molecular cascade detail, clinical symptom correlation, 4K ultra HD, hypersensitivity pathophysiology"
+  },
+  {
+    "id": 70,
+    "title": "Immunological Memory Formation",
+    "category": "Immune System",
+    "description": "Memory B and T cells after infection",
+    "prompt": "Comprehensive 3D animation of immune memory development, initial pathogen exposure, lymphocyte activation and proliferation, memory cell differentiation, long-lived cell populations, secondary response speed and magnitude, before-after comparison, 4K resolution, vaccination principle visualization"
+  },
+  {
+    "id": 71,
+    "title": "DNA Double Helix Structure",
+    "category": "DNA & Cellular Biology",
+    "description": "Watson-Crick DNA molecular architecture",
+    "prompt": "Ultra detailed 3D molecular visualization of DNA double helix, sugar-phosphate backbone, complementary base pairing, adenine-thymine and guanine-cytosine hydrogen bonds, major and minor grooves, molecular rotation, atomic detail level, scientific lighting, 4K ultra HD, molecular genetics education"
+  },
+  {
+    "id": 72,
+    "title": "Mitosis Cell Division",
+    "category": "DNA & Cellular Biology",
+    "description": "Complete mitotic cell division process",
+    "prompt": "Medical 3D time-lapse of mitosis, chromatin condensation, nuclear envelope breakdown, spindle formation, chromosome alignment at metaphase plate, sister chromatid separation, cytokinesis, two daughter cells, fluorescent labeling style, cellular detail, 4K resolution, cell cycle visualization"
+  },
+  {
+    "id": 73,
+    "title": "mRNA Transcription Process",
+    "category": "DNA & Cellular Biology",
+    "description": "RNA polymerase synthesizing mRNA from DNA",
+    "prompt": "Extreme macro 3D molecular animation of transcription, RNA polymerase binding to promoter, DNA unwinding, complementary RNA strand synthesis, mRNA processing with cap and tail, nuclear export, molecular machinery detail, scientific visualization, 4K ultra HD, gene expression"
+  },
+  {
+    "id": 74,
+    "title": "Protein Translation at Ribosome",
+    "category": "DNA & Cellular Biology",
+    "description": "Ribosome building protein from mRNA",
+    "prompt": "Detailed 3D animation of translation, ribosome binding to mRNA, tRNA bringing amino acids, peptide bond formation, growing polypeptide chain, ribosome movement along mRNA, molecular detail level, protein folding beginning, 4K resolution, protein synthesis visualization"
+  },
+  {
+    "id": 75,
+    "title": "Cell Membrane Transport",
+    "category": "DNA & Cellular Biology",
+    "description": "Molecules crossing phospholipid bilayer",
+    "prompt": "Medical 3D microscopic view of cell membrane, phospholipid bilayer structure, channel proteins, carrier proteins, active and passive transport, ion pumps, membrane fluidity, molecular selectivity, cross-sectional detail, 4K ultra HD, membrane physiology education"
+  },
+  {
+    "id": 76,
+    "title": "Mitochondrial ATP Production",
+    "category": "DNA & Cellular Biology",
+    "description": "Cellular respiration in mitochondria",
+    "prompt": "Ultra detailed 3D visualization of mitochondrion, electron transport chain in inner membrane, proton gradient generation, ATP synthase rotation, oxidative phosphorylation, cristae structure, energy production, molecular machinery, scientific lighting, 4K resolution, bioenergetics"
+  },
+  {
+    "id": 77,
+    "title": "Telomere Shortening Aging",
+    "category": "DNA & Cellular Biology",
+    "description": "Chromosome telomeres after each division",
+    "prompt": "Medical 3D animation of telomere attrition, chromosome ends shortening with each cell division, protective caps diminishing, eventual cellular senescence, aging mechanism, comparative time-lapse, molecular detail, clinical implications, 4K ultra HD, cellular aging education"
+  },
+  {
+    "id": 78,
+    "title": "CRISPR Gene Editing",
+    "category": "DNA & Cellular Biology",
+    "description": "Cas9 cutting and modifying DNA sequence",
+    "prompt": "Cutting-edge 3D molecular visualization of CRISPR-Cas9, guide RNA directing Cas9 to target DNA sequence, double-strand break, DNA repair with desired edit, gene modification precision, molecular detail, biotechnology application, scientific style, 4K resolution, genetic engineering"
+  },
+  {
+    "id": 79,
+    "title": "Apoptosis Programmed Cell Death",
+    "category": "DNA & Cellular Biology",
+    "description": "Controlled cell self-destruction process",
+    "prompt": "Dramatic 3D cellular animation of apoptosis, caspase activation, chromatin condensation, membrane blebbing, cell fragmentation into apoptotic bodies, phagocyte cleanup, orderly cell death, time-lapse progression, 4K ultra HD, programmed cell death visualization"
+  },
+  {
+    "id": 80,
+    "title": "Stem Cell Differentiation",
+    "category": "DNA & Cellular Biology",
+    "description": "Pluripotent stem cell becoming specialized",
+    "prompt": "Medical 3D animation of stem cell differentiation, pluripotent cell with multiple potential fates, gene expression changes, morphological transformation into specialized cell type, neuron muscle or blood cell example, developmental pathway, cellular detail, 4K resolution, regenerative medicine"
+  },
+  {
+    "id": 81,
+    "title": "Retinal Light Detection",
+    "category": "Ophthalmology",
+    "description": "Photoreceptors converting light to signals",
+    "prompt": "Ultra detailed 3D visualization of retinal photoreceptors, rod and cone cells, light photons striking photopigments, molecular isomerization, phototransduction cascade, electrical signal generation, layered retina structure, microscopic detail, 4K ultra HD, vision physiology education"
+  },
+  {
+    "id": 82,
+    "title": "Corneal Refraction Process",
+    "category": "Ophthalmology",
+    "description": "Light bending through cornea and lens",
+    "prompt": "Medical 3D animation of light refraction in eye, cornea providing majority of focusing power, lens fine-tuning, light converging on retina, accommodation mechanism, transparent eye structures, ray tracing visualization, optical physics demonstration, 4K resolution, refractive optics"
+  },
+  {
+    "id": 83,
+    "title": "Tear Film Lubrication",
+    "category": "Ophthalmology",
+    "description": "Lacrimal gland producing protective tears",
+    "prompt": "Detailed 3D visualization of tear film layers, mucin aqueous and lipid layers, lacrimal gland secretion, tear distribution across cornea, blinking spreading film, drainage through lacrimal duct, ocular surface protection, 4K ultra HD, ocular surface physiology"
+  },
+  {
+    "id": 84,
+    "title": "Optic Nerve Signal Transmission",
+    "category": "Ophthalmology",
+    "description": "Visual information traveling to brain",
+    "prompt": "Comprehensive 3D animation of visual pathway, ganglion cell axons forming optic nerve, optic chiasm partial crossing, lateral geniculate nucleus relay, optic radiations to visual cortex, signal processing stages, anatomical accuracy, 4K resolution, visual neuroscience"
+  },
+  {
+    "id": 85,
+    "title": "Pupillary Light Reflex",
+    "category": "Ophthalmology",
+    "description": "Iris adjusting pupil size for light",
+    "prompt": "Medical 3D visualization of pupillary reflex, bright light detection, parasympathetic activation, sphincter pupillae contraction, pupil constriction, consensual response in other eye, neural pathway, protective mechanism, 4K ultra HD, ocular reflexes education"
+  },
+  {
+    "id": 86,
+    "title": "Macular Degeneration Process",
+    "category": "Ophthalmology",
+    "description": "Age-related damage to central retina",
+    "prompt": "Medical 3D comparison of healthy and diseased macula, drusen deposits accumulating, photoreceptor degeneration, central vision loss, choroidal neovascularization in wet form, retinal cross-section, pathological changes, clinical perspective, 4K resolution, retinal disease visualization"
+  },
+  {
+    "id": 87,
+    "title": "Cataract Lens Opacity",
+    "category": "Ophthalmology",
+    "description": "Crystalline lens becoming clouded",
+    "prompt": "Realistic 3D visualization of cataract formation, lens protein denaturation, progressive opacification, light scattering, vision impairment simulation, before-after comparison, lens cross-section, aging-related changes, 4K ultra HD, cataract pathophysiology"
+  },
+  {
+    "id": 88,
+    "title": "Glaucoma Pressure Damage",
+    "category": "Ophthalmology",
+    "description": "Elevated intraocular pressure damaging optic nerve",
+    "prompt": "Medical 3D animation of glaucoma pathology, aqueous humor drainage obstruction, intraocular pressure elevation, optic nerve head cupping, retinal ganglion cell death, peripheral vision loss pattern, anatomical detail, clinical implications, 4K resolution, glaucoma education"
+  },
+  {
+    "id": 89,
+    "title": "Accommodation Mechanism",
+    "category": "Ophthalmology",
+    "description": "Lens changing shape for near focus",
+    "prompt": "Detailed 3D visualization of accommodation, ciliary muscle contraction, zonular fiber relaxation, lens becoming more spherical, increased refractive power for near vision, young versus aging lens comparison, biomechanical detail, 4K ultra HD, focusing physiology"
+  },
+  {
+    "id": 90,
+    "title": "Color Vision Cone Cells",
+    "category": "Ophthalmology",
+    "description": "Three types of cones detecting color",
+    "prompt": "Medical 3D microscopic view of cone photoreceptors, S M and L cones with different spectral sensitivities, trichromatic color vision, wavelength-specific responses, foveal concentration, color processing demonstration, cellular detail, 4K resolution, color vision physiology"
+  },
+  {
+    "id": 91,
+    "title": "Epidermis Layer Structure",
+    "category": "Dermatology",
+    "description": "Five layers of outermost skin",
+    "prompt": "Ultra detailed 3D cross-section of epidermis, stratum basale through stratum corneum, keratinocyte maturation and migration, melanocytes producing pigment, layered architecture, cellular detail, dermal-epidermal junction, 4K ultra HD, skin histology education"
+  },
+  {
+    "id": 92,
+    "title": "Wound Healing Phases",
+    "category": "Dermatology",
+    "description": "Skin repair from injury to scar",
+    "prompt": "Medical 3D time-lapse of wound healing, hemostasis and clot formation, inflammation phase, proliferation with granulation tissue, re-epithelialization, remodeling and scar maturation, cellular activities visible, weeks-long process compressed, 4K resolution, tissue repair visualization"
+  },
+  {
+    "id": 93,
+    "title": "Melanin Production Process",
+    "category": "Dermatology",
+    "description": "Melanocytes synthesizing skin pigment",
+    "prompt": "Microscopic 3D animation of melanocyte, tyrosinase enzyme converting tyrosine to melanin, melanosomes packaging pigment, transfer to keratinocytes, UV protection mechanism, skin tone determination, cellular detail, scientific visualization, 4K ultra HD, pigmentation physiology"
+  },
+  {
+    "id": 94,
+    "title": "Hair Follicle Growth Cycle",
+    "category": "Dermatology",
+    "description": "Hair shaft development and shedding",
+    "prompt": "Detailed 3D visualization of hair follicle, anagen growth phase, catagen regression, telogen rest, new hair pushing old, sebaceous gland attached, dermal papilla blood supply, cycle progression, 4K resolution, hair biology education"
+  },
+  {
+    "id": 95,
+    "title": "Sweat Gland Secretion",
+    "category": "Dermatology",
+    "description": "Eccrine gland producing sweat for cooling",
+    "prompt": "Medical 3D animation of eccrine sweat gland, coiled secretory portion in dermis, duct ascending to skin surface, sweat secretion mechanism, evaporative cooling, thermoregulation function, gland structure detail, 4K ultra HD, skin physiology"
+  },
+  {
+    "id": 96,
+    "title": "Psoriasis Plaque Formation",
+    "category": "Dermatology",
+    "description": "Excessive skin cell turnover in psoriasis",
+    "prompt": "Medical 3D comparison of normal and psoriatic skin, keratinocyte hyperproliferation, shortened cell cycle, thick scaly plaques, inflammatory infiltrate, vascular changes, pathological detail, clinical correlation, 4K resolution, dermatological pathology"
+  },
+  {
+    "id": 97,
+    "title": "Dermal Collagen Network",
+    "category": "Dermatology",
+    "description": "Collagen fibers providing skin strength",
+    "prompt": "Ultra detailed 3D visualization of dermal collagen matrix, type I and III collagen bundles, elastic fiber network, fibroblasts maintaining structure, skin tensile strength, aging-related changes, microscopic detail, 4K ultra HD, skin biomechanics"
+  },
+  {
+    "id": 98,
+    "title": "Vitamin D Synthesis",
+    "category": "Dermatology",
+    "description": "UV light converting cholesterol to vitamin D",
+    "prompt": "Medical 3D molecular animation of cutaneous vitamin D synthesis, UVB photon striking 7-dehydrocholesterol, previtamin D3 formation, thermal isomerization to vitamin D3, molecular detail, skin layer context, photochemical reaction, 4K resolution, nutritional physiology"
+  },
+  {
+    "id": 99,
+    "title": "Burn Injury Depth",
+    "category": "Dermatology",
+    "description": "First, second, and third degree burn comparison",
+    "prompt": "Comprehensive 3D visualization of burn severity, superficial epidermal damage, partial-thickness dermal injury, full-thickness destruction to subcutaneous tissue, side-by-side comparison, healing potential correlation, clinical assessment, 4K ultra HD, burn pathology education"
+  },
+  {
+    "id": 100,
+    "title": "Langerhans Cell Immunity",
+    "category": "Dermatology",
+    "description": "Skin immune cells detecting pathogens",
+    "prompt": "Microscopic 3D animation of Langerhans cells in epidermis, dendritic morphology, antigen capture, migration to lymph nodes, T cell activation, skin immune surveillance, cellular immunology detail, 4K resolution, cutaneous immunity"
+  },
+  {
+    "id": 101,
+    "title": "Tumor Angiogenesis Process",
+    "category": "Oncology",
+    "description": "Cancer inducing new blood vessel growth",
+    "prompt": "Medical 3D visualization of tumor angiogenesis, VEGF secretion by cancer cells, endothelial cell activation, new capillary sprouting toward tumor, vascular network formation, nutrient supply enabling growth, molecular signaling, 4K ultra HD, cancer biology education"
+  },
+  {
+    "id": 102,
+    "title": "Metastatic Cascade",
+    "category": "Oncology",
+    "description": "Cancer cells spreading to distant organs",
+    "prompt": "Comprehensive 3D animation of metastasis, cancer cell invasion through basement membrane, intravasation into bloodstream, circulation, extravasation at distant site, secondary tumor formation, multi-step process, anatomical context, 4K resolution, cancer pathophysiology"
+  },
+  {
+    "id": 103,
+    "title": "Checkpoint Inhibitor Therapy",
+    "category": "Oncology",
+    "description": "Immunotherapy unleashing T cells against cancer",
+    "prompt": "Medical 3D molecular visualization of immune checkpoint blockade, PD-1/PD-L1 interaction preventing T cell activation, antibody blocking checkpoint, T cell attacking cancer cell, immune system reactivation, cancer immunotherapy mechanism, 4K ultra HD, oncology treatment"
+  },
+  {
+    "id": 104,
+    "title": "Cancer Cell Mitosis Dysregulation",
+    "category": "Oncology",
+    "description": "Uncontrolled division in malignant cells",
+    "prompt": "Dramatic 3D comparison of normal and cancer cell division, loss of cell cycle checkpoints, continuous proliferation, chromosomal abnormalities, apoptosis resistance, rapid successive divisions, cellular chaos, pathological detail, 4K resolution, cancer cell biology"
+  },
+  {
+    "id": 105,
+    "title": "Tumor Microenvironment",
+    "category": "Oncology",
+    "description": "Ecosystem surrounding cancer cells",
+    "prompt": "Detailed 3D visualization of tumor microenvironment, cancer cells surrounded by fibroblasts immune cells and vasculature, hypoxic regions, acidic pH, stromal support, complex cellular interactions, 3D tumor architecture, 4K ultra HD, cancer ecology"
+  },
+  {
+    "id": 106,
+    "title": "Radiation Therapy DNA Damage",
+    "category": "Oncology",
+    "description": "Ionizing radiation destroying cancer DNA",
+    "prompt": "Medical 3D molecular animation of radiation therapy, high-energy photons striking cancer cell nucleus, DNA double-strand breaks, repair mechanisms overwhelmed, cell death induction, normal tissue sparing, molecular damage visualization, 4K resolution, radiation oncology"
+  },
+  {
+    "id": 107,
+    "title": "Oncogene Activation",
+    "category": "Oncology",
+    "description": "Mutation converting normal gene to oncogene",
+    "prompt": "Scientific 3D visualization of oncogene formation, point mutation in growth factor gene, constitutive activation, uncontrolled cell signaling, transformation to malignancy, molecular cascade, gene-to-phenotype, 4K ultra HD, molecular oncology"
+  },
+  {
+    "id": 108,
+    "title": "Lymphoma Cell Proliferation",
+    "category": "Oncology",
+    "description": "Malignant lymphocytes in lymph node",
+    "prompt": "Medical 3D animation of lymphoma, abnormal lymphocyte accumulation in lymph node, disrupted architecture, monoclonal expansion, lymphoid follicle destruction, progressive enlargement, histopathological detail, 4K resolution, hematologic malignancy"
+  },
+  {
+    "id": 109,
+    "title": "CAR-T Cell Attack",
+    "category": "Oncology",
+    "description": "Engineered T cells targeting cancer",
+    "prompt": "Cutting-edge 3D visualization of CAR-T cell therapy, genetically modified T cells with chimeric antigen receptors, specific cancer cell recognition, cytotoxic attack, tumor destruction, cellular immunotherapy detail, 4K ultra HD, advanced cancer treatment"
+  },
+  {
+    "id": 110,
+    "title": "P53 Tumor Suppressor Loss",
+    "category": "Oncology",
+    "description": "Guardian of genome mutation allowing cancer",
+    "prompt": "Medical 3D molecular animation of p53 inactivation, mutation in tumor suppressor gene, loss of DNA damage checkpoint, damaged cells escaping apoptosis, cancer development, before-after cell behavior, molecular pathology, 4K resolution, cancer genetics"
+  },
+  {
+    "id": 111,
+    "title": "Laparoscopic Appendectomy",
+    "category": "Surgical Visualization",
+    "description": "Minimally invasive appendix removal",
+    "prompt": "Realistic 3D surgical simulation of laparoscopic appendectomy, trocar insertion, camera and instrument placement, appendix identification and dissection, mesoappendix division, stapling and removal, minimally invasive technique, surgical field view, 4K ultra HD, surgical education"
+  },
+  {
+    "id": 112,
+    "title": "Coronary Artery Bypass Graft",
+    "category": "Surgical Visualization",
+    "description": "CABG surgical procedure visualization",
+    "prompt": "Medical 3D animation of coronary bypass surgery, saphenous vein or mammary artery harvest, sternotomy, cardiopulmonary bypass, grafting vessel to coronary artery beyond blockage, anastomosis detail, surgical precision, 4K resolution, cardiac surgery demonstration"
+  },
+  {
+    "id": 113,
+    "title": "Robotic Prostatectomy",
+    "category": "Surgical Visualization",
+    "description": "Da Vinci robot-assisted prostate removal",
+    "prompt": "Advanced 3D visualization of robotic prostatectomy, da Vinci surgical system, articulating instruments with enhanced dexterity, 3D magnified view, prostate dissection, nerve-sparing technique, precise movements, technological surgery, 4K ultra HD, minimally invasive urology"
+  },
+  {
+    "id": 114,
+    "title": "Knee Arthroscopy Procedure",
+    "category": "Surgical Visualization",
+    "description": "Internal knee joint visualization and repair",
+    "prompt": "Realistic 3D arthroscopic surgery, small incisions, camera insertion into knee joint, internal joint visualization, meniscus tear repair or removal, ACL reconstruction, surgical instruments working, minimally invasive approach, 4K resolution, orthopedic surgery education"
+  },
+  {
+    "id": 115,
+    "title": "Craniotomy Brain Access",
+    "category": "Surgical Visualization",
+    "description": "Skull opening for brain surgery",
+    "prompt": "Medical 3D surgical animation of craniotomy, scalp incision, craniotome cutting bone flap, dura opening, brain exposure, tumor or aneurysm access, meticulous technique, neurosurgical detail, surgical lighting, 4K ultra HD, neurosurgery visualization"
+  },
+  {
+    "id": 116,
+    "title": "Cesarean Section Delivery",
+    "category": "Surgical Visualization",
+    "description": "Surgical birth through abdominal incision",
+    "prompt": "Comprehensive 3D visualization of C-section, transverse lower abdominal incision, layer-by-layer dissection, uterine incision, baby delivery, placental removal, uterine closure, multilayer repair, obstetric surgery, 4K resolution, surgical obstetrics"
+  },
+  {
+    "id": 117,
+    "title": "Cataract Phacoemulsification",
+    "category": "Surgical Visualization",
+    "description": "Ultrasonic lens fragmentation and removal",
+    "prompt": "Detailed 3D ophthalmic surgery, corneal incision, continuous curvilinear capsulorhexis, phacoemulsification probe fragmenting lens, irrigation-aspiration, intraocular lens implantation, microscopic precision, surgical detail, 4K ultra HD, cataract surgery education"
+  },
+  {
+    "id": 118,
+    "title": "Spinal Fusion Procedure",
+    "category": "Surgical Visualization",
+    "description": "Vertebrae stabilization with hardware",
+    "prompt": "Medical 3D surgical visualization of spinal fusion, posterior approach, muscle dissection, pedicle screw placement, rod connection, bone graft application, spinal stabilization, hardware positioning, orthopedic spine surgery, 4K resolution, surgical technique demonstration"
+  },
+  {
+    "id": 119,
+    "title": "Liver Resection Segmentectomy",
+    "category": "Surgical Visualization",
+    "description": "Partial liver removal preserving function",
+    "prompt": "Complex 3D hepatic surgery, liver segmental anatomy, vascular and biliary control, parenchymal transection, tumor removal with margin, hemostasis, functional preservation, surgical oncology, detailed anatomy, 4K ultra HD, hepatobiliary surgery"
+  },
+  {
+    "id": 120,
+    "title": "Endovascular Aneurysm Repair",
+    "category": "Surgical Visualization",
+    "description": "Catheter-based aortic aneurysm exclusion",
+    "prompt": "Advanced 3D visualization of EVAR procedure, femoral artery access, guidewire and catheter advancement, stent-graft deployment in aortic aneurysm, aneurysm exclusion from circulation, fluoroscopic guidance simulation, minimally invasive vascular surgery, 4K resolution, interventional radiology"
+  }
+]
